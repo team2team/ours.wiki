@@ -15,7 +15,7 @@ It's Tom here. On this page we will have all information about our game (genre, 
 
 **Tools**: Unreal Engines, turbosquid.com,
 
-**Inspirations**: beatsaber, [please, don't touch anything](https://www.youtube.com/watch?v=R2fOg8VssEE) 
+**Inspirations**: beatsaber, [please, don't touch anything](https://www.youtube.com/watch?v=R2fOg8VssEE),
 
 **Milestones**
 
