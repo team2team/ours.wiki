@@ -12,7 +12,9 @@ It's Tom here. On this page we will have all information about our game (genre, 
 
 - Idea 1: A simple, easy-to-play carnival shooting (or throwing) game with a twist. For example, a target shooting game with certain unique targets that will change the game environment when shot (ie. shooting a bird target makes every other targets birds, shooting a lightbulb target makes the lightbulbs in the background go off/explode, shooting an old toy reveals a ghost child,...)
 - Idea 2: An carnival with multiple simple designed games/locations that players can explore using teleportation. As the player explore the carnival, they observe the environment changing from fun to eerie and realize it's not a normal carnival but there's something off (dangerous, creepy or weird, quirky, supernatural). Phenomenons can be environment changing from colorful to dark, or certain easter eggs that take player to secret locations or change aspects/objects of certain games.
+
 **Tools**: Unreal Engines, turbosquid.com,
+
 **Inspirations**: beatsaber, [please, don't touch anything](https://www.youtube.com/watch?v=R2fOg8VssEE) 
 
 **Milestones**
